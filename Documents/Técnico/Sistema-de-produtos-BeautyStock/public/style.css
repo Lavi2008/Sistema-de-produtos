@@ -1,0 +1,58 @@
+body{
+    margin: 0;
+    font-family: 'Katibeh';
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #FF0073, #FF6AAD);
+}
+.container{
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 300px;
+}
+/*titulo cadastro*/
+.cadastro-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #cb055e;
+    font-size: 30px;
+}
+.cadastro-form h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5a5a5a;
+    font-size: 18px; 
+}
+
+/* Inputs */
+.cadastro-form input {
+    width: 93%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botão */ 
+.cadastro-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff0073;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    border: 2px solid #ff0073;
+}
+
+.cadastro-form button:hover {
+    background-color: white;
+    color: #ff0073;
+}
+a{
+    text-decoration: none;  
+} 
